@@ -1,10 +1,10 @@
-# RE:INTEGRAL for PS Vita
+# RE:INTEGRAL for Android
 
-A native PlayStation Vita port of **Metal Gear Solid Integral**, built on
-[RE:INTEGRAL](https://github.com/Drommedhar/mgs-reintegral), the unofficial
+A native Android port of **Metal Gear Solid Integral**, built on
+[RE:INTEGRAL](https://github.com/Drommedhar/mgs-reintegral) and [Vita](https://github.com/NeoLTK/mgs-reintegral-vita), the unofficial
 native source port made from FoxdieTeam's recovered C and the PsyZ platform
-library. This is not emulation: the game's code is compiled for the Vita's ARM
-CPU and draws through its GPU.
+library. This is not emulation: the game's code is compiled for ARM
+CPU and GPU.
 
 > Work in progress. No game data is included: you need your own copy of the
 > game. See [Legal](#legal).
@@ -14,16 +14,13 @@ kept in [README.upstream.md](README.upstream.md).
 
 ## Features
 
-- Native code with a SceGxm renderer, rendered at 3x internally (2x as an option)
-- Native 16:9: the engine widens the field of view, nothing is stretched or
+- Native code, rendered at 3x internally (2x as an option)
+- Native 16:9: or 20:9 the engine widens the field of view, nothing is stretched or
   cropped (the original 4:3 is an option)
 - 60 frames per second in most scenes; the PS1 GPU queue on its own core
-- Sound through sceAudioOut, reverb and final mixing on another core
-- Memory card saves in `ux0:data/mgs`
+- Memory card saves in Android/Media
 - Both discs: the port changes the disc by itself when the game asks for the
   other one
-- L2/R2 on the front touch screen, or on the rear touchpad
-- An options menu started from the LiveArea
 - An experimental third-person camera
 - Optional precise geometry, as PGXP does in PS1 emulators: models without the
   PS1's polygon jitter and texture warping (see [Precise geometry](#precise-geometry))
